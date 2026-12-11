@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Abdul Basit 👋
 
-<!--
-**basitdev1803-hash/basitdev1803-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Final-Year BSc Computer Science Student
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a final-year Computer Science student developing my
+technical skills through academic and personal projects.
+
+I am passionate about technology, problem-solving and
+building practical software solutions.
+
+## Currently Working On
+
+- Completing my BSc Computer Science degree
+- Developing my programming and software development skills
+- Building my GitHub project portfolio
+
+## Career Goals
+
+- Develop practical, real-world software solutions
+- Gain professional experience in the technology industry
+- Continuously learn and explore new technologies
+
+---
+
+Thank you for visiting my GitHub profile!
